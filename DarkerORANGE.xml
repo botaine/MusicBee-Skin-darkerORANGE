@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root dependsOn="base\DarkerORANGE.xmlc">
+<variables>
+accent = "255,100,0"
+font_1 = "255,255,255"
+</variables>
+<element id="Content[TrackDetail].Body.Highlight" bg="accent" fg="font_1" />
+<element id="NowPlayingList[TrackDetail].Highlight" bg="accent" bdr="accent" fg="font_1" />
+<element id="FilterPanel.Highlight" bg="accent" bdr="accent" fg="font_1" />
+<element id="ColumnBrowser.Highlight" bg="accent" fg="font_1" />
+<element id="Panel.Body.Highlight" bg="accent" fg="font_1" />
+<element id="Panel.ChildBody.Highlight" bg="accent" fg="font_1" />
+<element id="Menu.ParentItem.Highlight" bg="accent" fg="font_1" />
+<element id="Menu.ParentItem.Pressed" bg="accent" fg="font_1" />
+<element id="InlineMenu.ParentItem.Highlight" bg="accent" fg="font_1" />
+<element id="InlineMenu.ParentItem.Pressed" bg="accent" fg="font_1" />
+<element id="Menu.DropDown.Highlight" bg="accent" bdr="accent" />
+<element id="Menu.DropDown.HighlightText" fg="font_1" />
+<element id="Controls.VerticalMenu.Highlight" bg="accent" fg="font_1" />
+<element id="Controls.Button.Highlight" bg="accent" fg="font_1" bdr="accent" />
+<element id="Controls.DropdownButton.Highlight" bg="accent" fg="font_1" bdr="accent" />
+<element id="Controls.RadioButton.Default" bg="accent" fg="70,70,70" />
+<element id="Controls.VerticalMenu.Lowlight" bg="accent" fg="font_1" />
+<element id="Controls.InputControl.Lowlight" bg="accent" fg="font_1" />
+<element id="Controls.InputControl.Highlight" bg="accent" fg="font_1" />
+</root>
