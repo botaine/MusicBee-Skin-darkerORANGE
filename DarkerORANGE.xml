@@ -23,4 +23,5 @@ font_1 = "255,255,255"
 <element id="Controls.VerticalMenu.Lowlight" bg="accent" fg="font_1" />
 <element id="Controls.InputControl.Lowlight" bg="accent" fg="font_1" />
 <element id="Controls.InputControl.Highlight" bg="accent" fg="font_1" />
+<element id="Menu.CommandButton.Selected" bg="accent" fg="font_1" bdr="accent" />
 </root>
